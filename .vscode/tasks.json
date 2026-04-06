@@ -1,0 +1,27 @@
+{
+    // Run all Playwright tests
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Playwright Test",
+            "type": "shell",
+            "command": "npx playwright test",
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Playwright Test UI",
+            "type": "shell",
+            "command": "npx playwright test --ui",
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Playwright Codegen",
+            "type": "shell",
+            "command": "npx playwright codegen",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
